@@ -1,0 +1,120 @@
+
+<!-- Feedback Form-->
+
+<!DOCTYPE html>
+
+<html lang = "en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      
+    <title> Feedback Form </title>
+
+    <style> 
+
+        body{
+            padding: 10px; 
+            border: 2px solid brown; 
+            border-radius: 8px;
+            background-color: lightcyan;
+             
+            }
+        
+        fieldset{
+                padding: 10px; 
+                border: 2px solid green;
+                }
+       
+        
+    </style>
+
+</head>
+
+ <body>
+    <h1> Coffee Cafe Feedback Form</h1>
+
+     <!-- Personal Information
+          [Full Name (Text Input) 
+           Email Address (Email Input)
+           Password (Password Input for account verification)]-->
+
+  <form action="/submit" method="post"> 
+    
+<fieldset>
+   <legend> Personal Information</legend><br>
+
+    <label for="name">Full Name:</label>
+    <input type="text" id="name" name="name" placeholder="Enter your fullname" maxlength="20" minlength="10" style= "padding:5px; border: 1px solid brown;" required> <br><br>
+
+    <label for="email">Email Address:</label>
+    <input type="email" id="email" name="email" placeholder="Enter your email" maxlength="25" minlength="15" style= "padding:5px; border: 1px solid brown;" required > <br><br>
+
+
+    <label for="password">Password:</label>
+    <input type="password" id="password" name="password" placeholder="Enter your password" maxlength="15" minlength="8" style= "padding:5px; border: 1px solid brown;" required><br><br>
+
+</fieldset> <br>
+
+<!--Feedback Category (Dropdown/Select Input)-->
+ <fieldset>
+    <legend> Feedback Details </legend>
+
+    <label for="category">Feedback Category:</label>
+    <select id="category" name="category">
+       <option value="select rating">Select rating</option>
+       <option value="excellent">Excellent</option>
+       <option value="good"> Good </option>
+       <option value="average">Average</option>
+       <option value="poor">Poor</option>
+    </select>
+
+ 
+
+<!-- Preferred Contact Method (Radio Buttons)-->
+
+    <p>Preferred Contact Method</p>
+
+       <label for="email">Email</label>
+           <input type="radio" id="email" name="contact" value="email">
+           
+       
+      <label for="phone"> Phone</label>
+           <input type="radio" id="phone" name="contact" value="phone">
+          
+
+ 
+<!-- Additional Features of Interest (Checkboxes)-->
+
+        <p>What did you like?</p>
+        
+            <label for="Quality">Quality</label>
+              <input type="checkbox" id="taste" name="like" value="taste"> <br>  
+               
+
+            <label for="service">Service</label> 
+            <input type="checkbox" id="service" name="like" value="service"> <br>
+            
+
+           <label for="ambience">Ambience</label>
+              <input type="checkbox" id="ambience" name="like" value="ambience">
+              <br><br>
+ 
+<!--Comments (Textarea)-->
+
+            <label for="message" >Comments:</label>
+             <textarea id="message" name="message" rows="3" cols="30" placeholder="Write your message here" maxlength="150"
+                       style="width: 500px; height: 20px; padding: 10px; border: 2px solid brown; border-radius: 8px;"></textarea>
+
+    </fieldset> <br>
+
+<!--Submit Button (to send the data) -->
+
+        <input type="submit" value="Submit Feedback" style="border: 2px solid brown;">
+
+
+   </form>
+
+ </body>
+
+</html>
